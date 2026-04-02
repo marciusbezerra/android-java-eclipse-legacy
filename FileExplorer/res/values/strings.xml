@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">File dialog</string>
+    <string name="location">Localização</string>
+    <string name="cant_read_folder">Diatório não pode ser lido!</string>
+    <string name="nnew">Novo</string>
+    <string name="select">Seleciona</string>
+    <string name="file_name">Arquivo:</string>
+    <string name="cancel">Cancela</string>
+    <string name="create">Salva</string>
+    <string name="no_data">Sem dados</string>
+    <color name="gray">#ffff0000</color>
+    <string name="err">Erro</string>    
+</resources>

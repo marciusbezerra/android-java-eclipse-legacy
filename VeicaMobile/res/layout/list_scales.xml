@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<HorizontalScrollView
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  android:layout_width="wrap_content"
+  android:layout_height="fill_parent"
+  android:fadeScrollbars="false"
+	android:scrollbarAlwaysDrawHorizontalTrack="false"
+	android:scrollbarFadeDuration="1"
+	android:scrollbarAlwaysDrawVerticalTrack="false"
+	android:fadingEdge="none"
+	android:fadingEdgeLength="1px" >
+
+	<LinearLayout 
+    android:orientation="vertical"
+		android:layout_width="wrap_content" 
+		android:layout_height="wrap_content">
+
+	<TableLayout
+		android:id="@+id/dynamic_header"
+		android:layout_width="fill_parent"
+		android:layout_height="fill_parent">    
+
+	<TableRow 
+		android:name="@+id/header"
+		android:background="@drawable/bg_title_datagrid">
+
+	<TextView 
+    android:id="@+id/horario_inicio"
+    android:layout_width="80px"
+    android:layout_height="35px"
+    android:layout_marginTop="10px"
+    android:text="@string/col_horario_inicio"
+    android:textColor="@color/title"
+    android:textSize="11dip"
+    android:textStyle="bold"
+    android:paddingLeft="8px"/>
+
+  <TextView 
+   	android:id="@+id/veiculo"
+    android:layout_width="88px"
+    android:layout_height="35px"
+    android:layout_marginTop="10px"
+    android:text="@string/col_veiculo"
+    android:textColor="@color/title"
+    android:textSize="11dip"
+    android:textStyle="bold"/>
+
+  <TextView 
+   	android:id="@+id/cod_motorista"
+    android:layout_width="120px"
+    android:layout_height="35px"
+    android:layout_marginTop="10px"
+    android:text="@string/col_motorista"
+    android:textColor="@color/title"
+    android:textSize="11dip"
+    android:textStyle="bold"/>
+
+  <TextView 
+   	android:id="@+id/nome_motorista"
+    android:layout_width="270px"
+    android:layout_height="35px"
+    android:layout_marginTop="10px"
+    android:textColor="@color/title"
+    android:textSize="11dip"
+    android:textStyle="bold"/>
+
+  <TextView 
+ 		android:id="@+id/cod_cobrador"
+    android:layout_width="110px"
+    android:layout_height="35px"
+    android:layout_marginTop="10px"
+    android:text="@string/col_cobrador"
+    android:textColor="@color/title"
+    android:textSize="11dip"
+    android:textStyle="bold"/>
+
+  <TextView 
+   	android:id="@+id/nome_cobrador"
+  	android:layout_width="280px"
+    android:layout_height="35px"
+    android:layout_marginTop="10px"
+    android:textColor="@color/title"
+    android:textSize="11dip"
+    android:textStyle="bold"/>
+
+  <TextView 
+   	android:id="@+id/tabela"
+    android:layout_width="105px"
+    android:layout_height="35px"
+    android:layout_marginTop="10px"
+    android:text="@string/col_tabela"
+    android:textColor="@color/title"
+    android:textSize="11dip"
+    android:textStyle="bold"/>
+
+  <TextView 
+   	android:id="@+id/linha"
+    android:layout_width="70px"
+    android:layout_height="35px"
+    android:layout_marginTop="10px"
+    android:text="@string/col_linha"
+    android:textColor="@color/title"
+    android:textSize="11dip"
+    android:textStyle="bold"/>
+
+  <TextView 
+ 		android:id="@+id/pegada"
+    android:layout_width="50px"
+    android:layout_height="35px"
+    android:layout_marginTop="10px"
+    android:text="@string/col_pegada"
+    android:textColor="@color/title"
+    android:textSize="11dip"
+    android:textStyle="bold"/>
+
+  <TextView 
+   	android:id="@+id/turno"
+    android:layout_width="50px"
+    android:layout_height="35px"
+    android:layout_marginTop="10px"
+    android:text="@string/col_turno"
+    android:textColor="@color/title"
+    android:textSize="11dip"
+    android:textStyle="bold"/>
+
+  <TextView 
+   	android:id="@+id/horario_final"
+    android:layout_width="75px"
+    android:layout_height="35px"
+    android:layout_marginTop="10px"
+    android:text="@string/col_horario_final"
+    android:textColor="@color/title"
+    android:textSize="11dip"
+    android:textStyle="bold"/>
+
+  <TextView 
+		android:id="@+id/escala"
+    android:layout_width="120px"
+    android:layout_height="35px"
+    android:layout_marginTop="10px"
+    android:text="@string/col_escala"
+    android:textColor="@color/title"
+    android:textSize="11dip"
+    android:textStyle="bold"/>
+
+  </TableRow>
+    
+ 	<LinearLayout 
+		android:layout_width="fill_parent"
+		android:layout_height="1dp"
+		android:orientation="horizontal"
+		android:background="@drawable/border_bottom">
+	</LinearLayout>
+
+  </TableLayout>
+    
+	<ScrollView 
+		android:layout_width="fill_parent" 
+		android:layout_height="fill_parent">
+
+	<TableLayout
+		android:id="@+id/dynamic_table"
+		android:layout_width="fill_parent"
+		android:layout_height="fill_parent"
+		android:scrollbars="horizontal" >    
+
+	<TableRow 
+		android:name="@+id/row"
+		android:background="@color/background">
+
+  <TextView 
+		android:id="@+id/row_horario_inicio"
+    android:layout_width="75px"
+    android:layout_height="0dip"/>
+
+  <TextView
+    android:id="@+id/row_veiculo"
+    android:layout_width="88px"
+    android:layout_height="0dip"/>
+
+  <TextView
+    android:id="@+id/row_cod_motorista"
+    android:layout_width="88px"
+    android:layout_height="0dip"/>
+
+  <TextView
+   	android:id="@+id/row_nome_motorista"
+    android:layout_width="302px"
+    android:layout_height="0dip" />
+
+  <TextView
+ 		android:id="@+id/row_cod_cobrador"
+    android:layout_width="88px"
+    android:layout_height="0dip"/>
+
+  <TextView
+   	android:id="@+id/row_nome_cobrador"
+  	android:layout_width="305px"
+    android:layout_height="0dip"/>
+
+  <TextView
+   	android:id="@+id/row_tabela"
+    android:layout_width="105px"
+    android:layout_height="0dip"/>
+
+  <TextView
+   	android:id="@+id/row_linha"
+    android:layout_width="70px"
+    android:layout_height="0dip"/>
+
+  <TextView
+ 		android:id="@+id/row_pegada"
+    android:layout_width="50px"
+    android:layout_height="0dip"/>
+
+  <TextView
+   	android:id="@+id/row_turno"
+    android:layout_width="50px"
+    android:layout_height="0dip"/>
+
+  <TextView
+   	android:id="@+id/row_horario_final"
+    android:layout_width="75px"
+    android:layout_height="0dip"/>
+
+  <TextView
+		android:id="@+id/row_escala"
+		android:layout_width="95px"
+		android:layout_height="0dip"/>
+
+	</TableRow>
+	</TableLayout>
+
+	</ScrollView>
+	</LinearLayout>
+</HorizontalScrollView>

@@ -1,0 +1,12 @@
+.metadata/
+bin/
+gen/
+tmp/
+*.class
+local.properties
+.DS_Store
+Thumbs.db
+
+# Legacy release packaging
+_release_assets/
+legacy-binaries-*.zip

@@ -1,0 +1,162 @@
+<project name="tru_mobile_build" default="build" basedir=".">
+	
+	<!-- Properties files -->
+	<property file="local.properties"/>
+	<property file="build.properties"/>
+	
+	<property name="proj.path" location="${basedir}" />
+	<property name="proj.lib" location="${proj.path}/../../../../lib/implementation/trunk" />
+
+	<import file="build.xml"/>
+	
+	<path id="compile.classpath">
+		<fileset dir="${proj.lib}">
+			<include name="*.jar" />
+		</fileset>
+		<path location="${build.classes}" />
+	</path>
+	
+	<path id="svnant.classpath">
+	 <fileset dir="${proj.lib}/subversion">     
+	  <include name="**/*.jar" />
+	 </fileset>
+	</path>
+	
+	<!-- Builds the application -->
+	<target name="build">
+		<delete dir="${proj.path}/bin" />
+		<delete dir="${proj.path}/deployed" />
+		<mkdir dir="${proj.path}/deployed"/>
+		<ant antfile="${proj.path}/build.xml" target="debug"/>
+		<copy file="${proj.path}/bin/tru_mobile_build.apk" 
+					  tofile="${proj.path}/deployed/tru_mobile.apk" />
+	</target>
+	
+	<!-- Install the package on the default emulator -->
+  <target name="install" depends="build">
+      <echo>Installing ${out-debug-package} onto default emulator...</echo>
+      <exec executable="${adb}" failonerror="true">
+      	<arg value="wait-for-device" />
+          <arg value="install" />
+          <arg value="${proj.path}/deployed/tru_mobile.apk" />
+      </exec>
+  </target>
+
+	<!-- Re-install the package on the default emulator -->
+  <target name="reinstall" depends="uninstall, install">
+  	<echo>Uninstalling ${application-package} from the default emulator...</echo>
+  	<exec executable="${adb}" failonerror="false">
+      	<arg value="wait-for-device" />
+      	<arg value="uninstall" />
+          <arg value="${application-package}" />
+      </exec>
+  	<echo>Re-installing ${application-package} from the default emulator...</echo>
+      <exec executable="${adb}" failonerror="true">
+      	<arg value="wait-for-device" />
+          <arg value="install" />
+          <arg value="-r" />
+          <arg value="${proj.path}/deployed/tru_mobile.apk" />
+      </exec>
+  </target>
+
+  <!-- Uinstall the package from the default emulator -->
+  <target name="uninstall" >
+      <echo>Uninstalling ${application-package} from the default emulator...</echo>
+      <exec executable="${adb}" failonerror="true">
+      	<arg value="wait-for-device" />
+      	<arg value="uninstall" />
+          <arg value="${application-package}" />
+      </exec>
+  </target>
+	
+	<!-- Run instrumentation tests -->
+    <target name="run-instrumentation-tests" depends="reinstall">
+    	<mkdir dir="${proj.path}/reports"/>
+        <echo>Running Instrumentation Tests...</echo>
+    	<tstamp>  
+    		<format property="timestamp" pattern="dd/MM/yyyy HH:mm:ss"/>  
+    	</tstamp>
+    	<echo>${timestamp}</echo>
+        <exec executable="${adb}" failonerror="true" output="${proj.path}/reports/tru_mobile_instrumentation_tests.log">
+        	<arg value="wait-for-device" />
+            <arg value="shell" />
+        	<arg value="am" />
+        	<arg value="instrument" />
+        	<arg value="-w" />
+            <arg value="${application-package}/${application-test-runner}" />
+        </exec>
+    </target>
+	
+	<!-- Run unit tests -->
+    <target name="run-unit-tests">
+    	<mkdir dir="${proj.path}/reports"/>
+        <echo>Running Unit Tests...</echo>
+    	<tstamp>  
+    		<format property="timestamp" pattern="dd/MM/yyyy HH:mm:ss"/>  
+    	</tstamp>
+    	<echo>${timestamp}</echo>
+        <exec executable="${adb}" failonerror="true" output="${proj.path}/reports/tru_mobile_unit_tests.log">
+        	<arg value="wait-for-device" />
+            <arg value="shell" />
+        	<arg value="am" />
+        	<arg value="instrument" />
+        	<arg value="-w" />
+            <arg value="${application-package}/${application-unit-test-runner}" />
+        </exec>
+    </target>
+	
+	<!-- Run monkey tests -->
+    <target name="run-monkey-tests">
+        <echo>Running Monkey Tests...</echo>
+    	<tstamp>  
+    		<format property="timestamp" pattern="dd/MM/yyyy HH:mm:ss"/>  
+    	</tstamp>
+    	<echo>${timestamp}</echo>
+        <exec executable="${adb}" failonerror="true" output="${proj.path}/reports/tru_mobile_monkey_tests.log">
+        	<arg value="wait-for-device" />
+            <arg value="shell" />
+        	<arg value="monkey" />
+        	<arg value="-p" />
+        	<arg value="${application-package}" />
+        	<arg value="-v" />
+            <arg value="${monkey.tests.events}" />
+        </exec>
+    </target>
+	
+	<!-- Runs an android emulator according to the set avd in build.properties -->
+    <target name="run-emulator">
+        <echo>Running emulator...</echo>
+    	<forget daemon="true">
+		    <exec executable="${emulator}" failonerror="true">
+	        	<arg value="-avd" />
+	            <arg value="${avd.loader}" />
+	        </exec>
+    	</forget>
+    </target>
+	
+	<target name="run-logcat">
+    	<echo>Running logcat...</echo>
+		<forget>
+			<exec executable="${adb}" failonerror="true">
+				<arg value="wait-for-device" />
+				<arg value="shell" />
+				<arg value="logcat" />
+			</exec>
+		</forget>
+		<echo>Finished...</echo>
+    </target>
+	
+  <target name="start-adb-server">
+     <forget daemon="true">
+         <echo>Starting adb server...</echo>
+  	   <exec executable="${adb}" failonerror="true">
+  			<arg value="kill-server" />
+  		</exec>
+     	    <exec executable="${adb}" failonerror="true">
+  	    	<arg value="wait-for-device" />
+  	    	<arg value="shell" />
+              <arg value="logcat" />
+          </exec>
+     	</forget>
+    </target>
+</project>

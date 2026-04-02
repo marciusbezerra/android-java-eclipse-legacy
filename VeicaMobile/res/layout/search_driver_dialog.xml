@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout 
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  android:id="@+id/layout_root"
+  android:orientation="vertical"
+  android:layout_width="fill_parent"
+  android:layout_height="fill_parent">
+    
+  <LinearLayout 
+    android:layout_width="fill_parent"
+		android:layout_height="70px"
+		android:orientation="horizontal"
+		android:background="@drawable/bg_title_datagrid"
+		android:paddingTop="0px">
+
+	<TextView
+		android:id="@+id/label_search"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:textColor="@color/title"
+		android:paddingTop="0px"
+		android:layout_marginLeft="10px"
+		android:layout_marginRight="10px"
+		android:text="@string/search_label"/>
+
+	<EditText
+   	android:id="@+id/search"
+		android:layout_width="400px"
+		android:layout_height="55px"
+		android:layout_marginRight="15px"
+		android:layout_marginTop="6px"/>
+        
+  <Button
+		android:id="@+id/btn_search"
+		android:layout_width="100dip"
+		android:layout_height="55px"
+		android:layout_marginTop="2px"
+		android:text="@string/search" />
+	</LinearLayout>
+	
+	<HorizontalScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+		android:layout_width="wrap_content"
+		android:layout_height="fill_parent"
+		android:fadeScrollbars="false"
+		android:scrollbarAlwaysDrawHorizontalTrack="false"
+		android:scrollbarFadeDuration="1"
+		android:scrollbarAlwaysDrawVerticalTrack="false"
+		android:fadingEdge="none"
+		android:fadingEdgeLength="1px">
+    
+	<TableLayout
+		android:id="@+id/dynamic_header"
+		android:layout_width="fill_parent"
+		android:layout_height="320px">    
+
+	<TableRow 
+		android:name="@+id/header"
+		android:background="@color/background"
+		android:paddingLeft="10px">
+
+	<TextView 
+  	android:id="@+id/horario_inicio"
+    android:layout_width="75px"
+    android:layout_height="wrap_content"
+    android:text="@string/col_horario_inicio"
+    android:textColor="@color/title"/>
+
+  <TextView 
+   	android:id="@+id/cod_motorista"
+    android:layout_width="120px"
+    android:layout_height="wrap_content"
+    android:text="@string/col_motorista"
+    android:textColor="@color/title"/>
+
+  <TextView 
+   	android:id="@+id/nome_motorista"
+    android:layout_width="270px"
+    android:layout_height="wrap_content"
+    android:textColor="@color/title"/>
+
+  <TextView 
+   	android:id="@+id/tabela"
+    android:layout_width="105px"
+    android:layout_height="wrap_content"
+    android:text="@string/col_tabela"
+    android:textColor="@color/title"/>
+
+  <TextView 
+   	android:id="@+id/linha"
+    android:layout_width="70px"
+    android:layout_height="wrap_content"
+    android:text="@string/col_linha"
+    android:textColor="@color/title"/>
+
+  <TextView 
+ 		android:id="@+id/pegada"
+    android:layout_width="50px"
+    android:layout_height="wrap_content"
+    android:text="@string/col_pegada"
+    android:textColor="@color/title"/>
+
+  <TextView 
+   	android:id="@+id/turno"
+    android:layout_width="50px"
+    android:layout_height="wrap_content"
+    android:text="@string/col_turno"
+    android:textColor="@color/title"/>
+
+  <TextView 
+   	android:id="@+id/horario_final"
+    android:layout_width="75px"
+    android:layout_height="wrap_content"
+    android:text="@string/col_horario_final"
+    android:textColor="@color/title"/>
+
+  <TextView 
+		android:id="@+id/escala"
+    android:layout_width="120px"
+    android:layout_height="wrap_content"
+    android:text="@string/col_escala"
+    android:textColor="@color/title"/>
+
+	</TableRow>
+	</TableLayout>
+	</HorizontalScrollView>
+    
+  <LinearLayout 
+		android:layout_width="fill_parent"
+		android:layout_height="50px"
+		android:orientation="horizontal"
+		android:background="@drawable/bg_title_datagrid"
+		android:paddingTop="0px">
+
+	<TextView
+		android:id="@+id/results"
+		android:layout_width="385px"
+		android:layout_height="wrap_content"
+		android:textColor="@color/title"
+		android:paddingTop="0px"
+		android:layout_marginLeft="5px"/>
+
+  <Button
+	   android:id="@+id/btn_first_page"
+	   android:layout_width="30dip"
+	   android:layout_height="25dip"
+	   android:paddingBottom="4dip"
+	   android:layout_marginTop="5px"
+	   android:layout_marginRight="8px"
+	   android:textSize="18px"
+	   android:text="@string/first_page"
+	   android:background="@drawable/tab_bg_unselected"
+	   android:textColor="@color/title" />
+
+  <Button
+    android:id="@+id/btn_previous"
+    android:layout_width="80dip"
+    android:layout_height="25dip"
+    android:paddingBottom="4dip"
+    android:layout_marginTop="5px"
+    android:layout_marginRight="8px"
+    android:textSize="18px"
+    android:text="@string/previous_page"
+    android:background="@drawable/tab_bg_unselected"
+    android:textColor="@color/title" />
+        
+  <Button
+		android:id="@+id/btn_next"
+		android:layout_width="80dip"
+		android:layout_height="25dip"
+		android:paddingBottom="4dip"
+		android:textSize="18px"
+		android:layout_marginTop="5px"
+		android:layout_marginRight="8px"
+		android:text="@string/next_page"
+		android:background="@drawable/tab_bg_unselected"
+		android:textColor="@color/title"/>
+        
+  <Button
+		android:id="@+id/btn_last_page"
+		android:layout_width="30dip"
+		android:layout_height="25dip"
+		android:paddingBottom="4dip"
+		android:textSize="18px"
+		android:layout_marginTop="5px"
+		android:text="@string/last_page"
+		android:background="@drawable/tab_bg_unselected"
+		android:textColor="@color/title"/>
+  </LinearLayout>
+</LinearLayout>

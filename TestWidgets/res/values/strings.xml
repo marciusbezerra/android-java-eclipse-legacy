@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hello">Hello World, TestesMenuActivity!</string>
+    <string name="app_name">Testes De Widget 2.2</string>
+    <string name="app_soma_numeros">Soma Números</string>
+    <string name="digite_numero_1">Digite o número 1</string>
+    <string name="digite_numero_2">Digite o número 2</string>
+    <string name="app_sistema_compras">Sistema de compras</string>
+    <string name="sc_selecione">Selecione os produtos desejados</string>
+    <string name="sc_arroz">Arroz (R$ 2,69)</string>
+    <string name="sc_leite">Leite (R$ 5,00)</string>
+    <string name="sc_carne">Carne (R$ 9,70)</string>
+    <string name="sc_feijao">Feijão (R$ 2,30)</string>
+    <string name="sc_bt_total">Total das Compras!</string>
+    <string name="app_calculo_salario">Cálculo de Salário</string>
+    <string name="cs_digite">Digite seu salário</string>
+    <string name="cs_percentual_aumento">Qual seu percentual de aumento?</string>
+    <string name="cs_perc_40">40%</string>
+    <string name="cs_perc_45">45%</string>
+    <string name="cs_perc_50">50%</string>
+    <string name="cs_calcular">Calcular novo salário</string>
+    <string name="app_lista_telefonica">Lista Telefônica</string>
+    <string name="lt_escolha">Escolha um contato</string>
+    <string name="app_visualizador_imagens">Visualizador de Imagens</string>
+    <string name="app_galeria_imagens">Galeria de Imagens</string>
+    <string name="app_test_progresso">Teste Barra de Progresso</string>
+    <string name="app_test_datepicker">Teste Date Picker</string>
+    <string name="app_test_timepicker">Teste Time Picker</string>
+    <string name="app_cadastro">Primeiro Cadastro</string>
+    <string name="bemvindo_cadastro">Bem vindo a aplicação de cadastro de pessoas. Este é um pequeno programa de demonstração de cadastro. Selecione uma opção abaixo:</string>
+    <string name="app_test_menu">Teste de menus</string>
+    <string name="app_lista_com_imagens">Lista com imagens</string>
+    <string name="app_atualiza_interface">Atualiza interface gráfica com Handler</string>
+    
+</resources>

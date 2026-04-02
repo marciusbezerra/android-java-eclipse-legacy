@@ -1,0 +1,5 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+	<!-- Login Menu -->
+	<item android:id="@+id/config" android:title="@string/settings_menu" />
+	<item android:id="@+id/about" android:title="@string/about_menu" />
+</menu>

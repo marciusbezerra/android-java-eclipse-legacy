@@ -1,0 +1,9 @@
+<resources>
+
+    <string name="app_name">Task Counter</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_nova">Nova</string>
+    <string name="menu_creditos">Créditos e Sugestões</string>
+    
+</resources>

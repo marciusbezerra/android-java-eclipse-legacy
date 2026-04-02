@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+	<EditTextPreference 
+		android:key="prefs_custom_ip"
+		android:title="@string/label_ws_address"
+		android:defaultValue="@string/value_ws_address"
+		android:lines="1"
+  	android:maxLines="1"/>
+
+	<CheckBoxPreference 
+		android:key="prefs_use_custom_proxy"
+		android:title="@string/label_proxy"
+		android:defaultValue="false" />
+	
+	<EditTextPreference 
+		android:key="prefs_custom_proxy"
+		android:title="@string/label_proxy_address"
+		android:summary="@string/label_proxy_custom"
+		android:dependency="prefs_use_custom_proxy"
+		android:defaultValue=""
+		android:lines="1"
+   	android:maxLines="1"
+   	android:maxLength="15"
+   	android:digits="0123456789."
+   	android:inputType="phone" />
+     		
+   	<EditTextPreference 
+		android:key="prefs_custom_proxy_port"
+		android:title="@string/label_proxy_port"
+		android:summary="@string/label_proxy_custom_port"
+		android:dependency="prefs_use_custom_proxy"
+		android:defaultValue=""
+		android:lines="1"
+   	android:maxLines="1"
+   	android:maxLength="5"
+   	android:digits="0123456789"
+   	android:inputType="phone" />
+
+</PreferenceScreen>

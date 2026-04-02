@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_weight="2" >
+
+        <ImageView
+            android:id="@+id/img_visualizacao"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:contentDescription="Visualização"
+            android:src="@drawable/nenhum_imagem" />
+    </LinearLayout>
+    
+    <LinearLayout
+        android:id="@+id/layout_bt_brower"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/bt_browser"
+            style="?android:attr/buttonStyleSmall"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="Selecionar diretório de imagens" />
+    </LinearLayout>    
+
+    <LinearLayout
+        android:id="@+id/layout_gallery"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="invisible" >
+
+        <Gallery
+            android:id="@+id/g_gallery"
+            android:layout_width="fill_parent"
+            android:layout_margin="2dp"
+            android:layout_height="40dp" />
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:orientation="vertical" android:layout_width="match_parent"
+	android:layout_height="match_parent">
+	<TextView android:text="@string/sc_selecione"
+		android:layout_width="wrap_content" android:layout_height="wrap_content"></TextView>
+	<CheckBox android:text="@string/sc_arroz" android:id="@+id/sc_ck_arroz"
+		android:layout_width="wrap_content" android:layout_height="wrap_content"></CheckBox>
+	<CheckBox android:text="@string/sc_leite" android:id="@+id/sc_ck_leite"
+		android:layout_width="wrap_content" android:layout_height="wrap_content"></CheckBox>
+	<CheckBox android:text="@string/sc_carne" android:id="@+id/sc_ck_carne"
+		android:layout_width="wrap_content" android:layout_height="wrap_content"></CheckBox>
+	<CheckBox android:text="@string/sc_feijao" android:id="@+id/sc_ck_feijao"
+		android:layout_width="wrap_content" android:layout_height="wrap_content"></CheckBox>
+	<Button android:text="@string/sc_bt_total" android:id="@+id/sc_bt_total"
+		android:layout_width="wrap_content" android:layout_height="wrap_content"></Button>
+
+</TableLayout>

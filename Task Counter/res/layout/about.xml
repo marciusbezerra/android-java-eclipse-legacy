@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" >
+
+    <ImageView
+        android:id="@+id/image"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="5dp"
+        android:src="@drawable/ic_launcher" />
+
+    <TextView
+        android:id="@+id/a_comentario"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@+id/image"
+        android:text="TaskCounter é um gerenciador e organizador de tempo de tarefas. Se você tiver alguma sugestão de melhoria para o app, fique a vontade e preencha o campo abaixo, ao clicar em Ok, se você tiver escrito algo, sua sugestão será enviada:" />
+
+    <EditText
+        android:id="@+id/a_sugestao"
+        android:layout_width="fill_parent"
+        android:layout_height="100dp"
+        android:layout_below="@+id/a_comentario"
+        android:layout_marginTop="5dp"
+        android:ems="10"
+        android:inputType="textMultiLine" />
+
+    <TextView
+        android:id="@+id/a_copyright"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/a_sugestao"
+        android:layout_marginTop="5dp"
+        android:text="Copyright (c) by Marcius C. Bezerra ([contato removido])" />
+    
+    <Button
+        android:id="@+id/dialogButtonOK"
+        android:layout_width="100px"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/a_copyright"
+        android:layout_marginRight="5dp"
+        android:layout_marginTop="10dp"
+        android:text="Ok" />
+
+</RelativeLayout>

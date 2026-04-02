@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AbsoluteLayout
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+	xmlns:android="http://schemas.android.com/apk/res/android">
+<TextView
+	android:id="@+id/am_hora_inicial"
+	android:layout_width="wrap_content"
+	android:layout_height="wrap_content"
+	android:text="00:00:00"
+	android:layout_x="16dp"
+	android:layout_y="68dp" />
+<TextView
+	android:id="@+id/am_duracao"
+	android:layout_width="wrap_content"
+	android:layout_height="wrap_content"
+	android:text="00:00:00"
+	android:layout_x="89dp"
+	android:layout_y="68dp" />
+<TextView
+	android:id="@+id/am_decorrido"
+	android:layout_width="wrap_content"
+	android:layout_height="wrap_content"
+	android:text="00:00:00"
+	android:layout_x="162dp"
+	android:layout_y="67dp" />
+
+<Button
+    android:id="@+id/am_play_pause"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_x="238dp"
+    android:layout_y="110dp"
+    android:text="Button" />
+
+<Button
+    android:id="@+id/am_edit"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_x="88dp"
+    android:layout_y="114dp"
+    android:text="Button" />
+
+<Button
+    android:id="@+id/am_remove"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_x="162dp"
+    android:layout_y="111dp"
+    android:text="Button" />
+
+<LinearLayout
+    android:layout_height="40dp"
+    android:layout_x="0dp"
+    android:layout_y="0dp"
+    android:background="#FFA500"
+    android:orientation="horizontal"
+    android:layout_width="fill_parent" >
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Exibir"
+        android:layout_gravity="center_vertical" />
+
+    <Spinner
+        android:id="@+id/am_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical" />
+</LinearLayout>
+
+<TextView
+    android:id="@+id/am_task"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_x="12dp"
+    android:layout_y="39dp"
+    android:text="TextView" />
+
+</AbsoluteLayout>

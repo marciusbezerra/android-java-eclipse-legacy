@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  android:layout_width="fill_parent"
+  android:layout_height="fill_parent"
+  android:orientation="vertical"
+  android:gravity="center_horizontal"
+  android:background="@color/background">
+  
+  <ImageView
+	android:id="@+id/logo"
+	android:layout_width="wrap_content"
+	android:layout_height="wrap_content"
+	android:src="@drawable/logo"
+	android:layout_marginTop="10dip" />
+        
+  <TextView
+	android:id="@+id/tv_un"
+	android:layout_width="wrap_content"
+	android:layout_height="wrap_content"
+	android:textSize="10pt"
+	android:text="@string/usuario"
+	android:textColor="@color/label"/>
+        
+  <EditText
+    android:id="@+id/et_un"
+    android:layout_width="150dip"
+    android:layout_height="wrap_content"
+    android:layout_toRightOf="@id/tv_un"
+   	android:singleLine="true"
+    android:layout_alignTop="@id/tv_un"/>
+        
+  <TextView
+    android:id="@+id/tv_pw"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:textSize="10pt"
+    android:text="@string/senha"
+    android:textColor="@color/label"
+    android:layout_alignParentLeft="true"
+    android:layout_below="@id/tv_un"
+    android:layout_marginTop="5dip"/>
+        
+  <EditText
+	android:id="@+id/et_pw"
+	android:layout_width="150dip"
+	android:layout_height="wrap_content"
+	android:layout_toRightOf="@id/tv_pw"
+	android:layout_alignTop="@id/tv_pw"
+	android:layout_below="@id/et_un"
+	android:singleLine="true"
+	android:password="true"/>
+        
+  <Button
+    android:id="@+id/btn_login"
+    android:layout_width="100dip"
+    android:layout_height="wrap_content"
+    android:layout_below="@id/et_pw"
+    android:layout_marginTop="10dip"
+    android:text="@string/entrar" />
+</LinearLayout>

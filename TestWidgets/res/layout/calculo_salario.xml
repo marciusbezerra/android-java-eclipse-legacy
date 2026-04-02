@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:orientation="vertical" android:layout_width="match_parent"
+	android:layout_height="match_parent">
+	<TextView android:text="@string/cs_digite"
+		android:layout_width="fill_parent" android:layout_height="wrap_content" />
+	<Spinner android:layout_height="wrap_content"
+		android:layout_width="match_parent" android:id="@+id/cs_sp_salario"></Spinner>
+	<TextView android:text="@string/cs_percentual_aumento"
+		android:layout_width="fill_parent" android:layout_height="wrap_content" />
+	<RadioGroup android:id="@+id/cs_rg_percentual"
+		android:layout_height="wrap_content" android:layout_width="wrap_content"
+		android:orientation="horizontal">
+		<RadioButton android:layout_height="wrap_content"
+			android:text="@string/cs_perc_40" android:layout_width="wrap_content"
+			android:id="@+id/cs_rb_40" android:checked="true"></RadioButton>
+		<RadioButton android:layout_height="wrap_content"
+			android:text="@string/cs_perc_45" android:layout_width="wrap_content"
+			android:id="@+id/cs_rb_45"></RadioButton>
+		<RadioButton android:layout_height="wrap_content"
+			android:text="@string/cs_perc_50" android:layout_width="wrap_content"
+			android:id="@+id/cs_rb_50"></RadioButton>
+	</RadioGroup>
+	<Button android:layout_height="wrap_content"
+		android:layout_width="fill_parent" android:id="@+id/cs_bt_calcular"
+		android:text="@string/cs_calcular"></Button>
+</LinearLayout>

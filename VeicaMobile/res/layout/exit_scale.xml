@@ -1,0 +1,634 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/ScrollView01"
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent"
+	android:background="@color/background">
+
+	<!-- FORMULARIO HORARIO -->
+	<AbsoluteLayout
+		android:id="@+id/horario"
+		android:layout_width="fill_parent" 
+		android:layout_height="fill_parent">
+
+	<TextView 
+		android:id="@+id/div_horario"
+		android:layout_width="780px"
+		android:layout_height="wrap_content"
+		android:text="@string/horario_title_edit_scale"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_x="10px"
+		android:layout_y="10px"
+		android:paddingLeft="7px"
+		android:background="@color/title_bg">
+	</TextView>
+
+	<TextView
+		android:id="@+id/lbl_datetime_begin"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="@string/horario_inicio_edit_scale"
+		android:layout_x="10px" 
+		android:layout_y="52px">
+	</TextView>
+	
+	<EditText 
+		android:id="@+id/fld_datetime_begin"
+		android:layout_height="55px"
+		android:layout_width="100px"
+		android:textSize="19px" 
+		android:layout_x="10px"
+		android:layout_y="84px">
+	</EditText>
+	
+	<TextView
+		android:id="@+id/lbl_datetime_end"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/horario_final_edit_scale"
+		android:layout_x="120px" 
+		android:layout_y="52px">
+	</TextView>
+	
+	<EditText 
+		android:id="@+id/fld_datetime_end"
+		android:layout_height="55px"
+		android:layout_width="100px"
+		android:textSize="19px"
+		android:layout_x="120px"
+		android:layout_y="84px">
+	</EditText>
+	
+	<!-- Veiculo Escalado -->
+	<TextView
+		android:id="@+id/div_veiculo" 
+		android:layout_width="780px"
+		android:layout_height="wrap_content"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:text="@string/veiculo_title_edit_scale"
+		android:layout_x="10px"
+		android:layout_y="150px"
+		android:paddingLeft="7px"
+    android:background="@color/title_bg">
+	</TextView>
+	
+	<TextView
+		android:id="@+id/lbl_action" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/acao_edit_scale"
+		android:layout_x="10px" 
+		android:layout_y="190px">
+	</TextView>
+	
+	<Spinner
+		android:id="@+id/fld_action_veiculo"
+		android:layout_width="215px" 
+		android:layout_height="60px"
+		android:entries="@array/scaled" 
+		android:entryValues="@array/values"
+		android:layout_x="10px"
+		android:layout_y="222px">
+	</Spinner>
+	
+	<TextView
+		android:id="@+id/lbl_code_veiculo"
+		android:layout_width="wrap_content" 
+		android:layout_height="wrap_content"
+		android:text="@string/escalado_edit_scale"
+		android:layout_x="230px" 
+		android:layout_y="190px">
+	</TextView>
+	
+	<EditText
+		android:id="@+id/fld_code_veiculo"
+		android:layout_width="140px"
+		android:layout_height="55px"
+		android:textSize="19px" 
+		android:layout_x="230px"
+		android:layout_y="224px">
+	</EditText>
+	
+	<TextView
+		android:id="@+id/lbl_tbl_veiculo" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/tabela_edit_scale"
+		android:layout_x="390px" 
+		android:layout_y="190px">
+	</TextView>
+		
+	<TextView
+		android:id="@+id/fld_tbl_veiculo" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text=""
+		android:layout_x="390px" 
+		android:layout_y="235px">
+	</TextView>
+	
+	<TextView
+		android:id="@+id/lbl_lin_veiculo" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/linha_edit_scale"
+		android:layout_x="490px" 
+		android:layout_y="190px">
+	</TextView>
+		
+	<TextView
+		android:id="@+id/fld_lin_veiculo" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text=""
+		android:layout_x="490px" 
+		android:layout_y="235px">
+	</TextView>
+	
+	<TextView
+		android:id="@+id/lbl_peg_veiculo" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/pegada_edit_scale"
+		android:layout_x="575px" 
+		android:layout_y="190px">
+	</TextView>
+		
+	<TextView
+		android:id="@+id/fld_peg_veiculo" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text=""
+		android:layout_x="575px" 
+		android:layout_y="235px">
+	</TextView>
+	
+	<!-- FORMULARIO VEICULO SUBSTITUTO -->
+	<TextView
+		android:id="@+id/lbl_action_veiculo_sub" 
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content" 
+		android:text="@string/acao_edit_scale"
+		android:layout_x="10px" 
+		android:layout_y="290px">
+	</TextView>
+	
+	<Spinner
+		android:id="@+id/fld_action_veiculo_sub"
+		android:layout_width="215px" 
+		android:layout_height="60px"
+		android:entries="@array/substitute" 
+		android:entryValues="@array/values"
+		android:layout_x="10px"
+		android:layout_y="320px">
+	</Spinner>
+	
+	<TextView
+		android:id="@+id/lbl_code_veiculo_sub"
+		android:layout_width="wrap_content" 
+		android:layout_height="wrap_content"
+		android:text="@string/substituto_edit_scale"
+		android:layout_x="230px" 
+		android:layout_y="290px">
+	</TextView>
+	
+	<EditText
+		android:id="@+id/fld_code_veiculo_sub"
+		android:layout_width="140px"
+		android:layout_height="55px"
+		android:textSize="19px" 
+		android:layout_x="230px"
+		android:layout_y="322px">
+	</EditText>
+	
+	<Button
+		android:id="@+id/btn_search_veiculo"
+		android:layout_width="wrap_content" 
+		android:layout_height="55px"
+		android:text="@string/procurar_edit_scale" 
+		android:layout_x="380px"
+		android:layout_y="322px">
+	</Button>
+	
+	<!-- MOTORISTA Escalado -->
+	<TextView
+		android:id="@+id/div_motorista" 
+		android:layout_width="780px"
+		android:layout_height="fill_parent"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:text="@string/motorista_edit_scale"
+		android:layout_x="10px"
+		android:layout_y="395px"
+		android:paddingLeft="5px"
+    android:background="@color/title_bg">
+	</TextView>
+	
+	<TextView
+		android:id="@+id/lbl_action_motorista" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/acao_edit_scale"
+		android:layout_x="10px" 
+		android:layout_y="435px">
+	</TextView>
+	
+	<Spinner
+		android:id="@+id/fld_action_motorista"
+		android:layout_width="215px" 
+		android:layout_height="60px"
+		android:entries="@array/scaled" 
+		android:entryValues="@array/values"
+		android:layout_x="10px"
+		android:layout_y="470px">
+	</Spinner>
+	
+	<TextView
+		android:id="@+id/lbl_code_motorista"
+		android:layout_width="wrap_content" 
+		android:layout_height="wrap_content"
+		android:text="@string/escalado_edit_scale"
+		android:layout_x="230px" 
+		android:layout_y="435px">
+	</TextView>
+	
+	<EditText
+		android:id="@+id/fld_cod_motorista"
+		android:layout_width="290px"
+		android:layout_height="55px"
+		android:textSize="19px" 
+		android:layout_x="230px"
+		android:layout_y="472px">
+	</EditText>
+	
+	<TextView
+		android:id="@+id/lbl_tbl_motorista" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/tabela_edit_scale"
+		android:layout_x="530px" 
+		android:layout_y="435px">
+	</TextView>
+		
+	<TextView
+		android:id="@+id/fld_tbl_motorista" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text=""
+		android:layout_x="530px" 
+		android:layout_y="480px">
+	</TextView>
+	
+	<TextView
+		android:id="@+id/lbl_lin_motorista" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/linha_edit_scale"
+		android:layout_x="630px" 
+		android:layout_y="435px">
+	</TextView>
+		
+	<TextView
+		android:id="@+id/fld_lin_motorista" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text=""
+		android:layout_x="630px" 
+		android:layout_y="480px">
+	</TextView>
+	
+	<TextView
+		android:id="@+id/lbl_peg_motorista" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/pegada_edit_scale"
+		android:layout_x="715px" 
+		android:layout_y="435px">
+	</TextView>
+		
+	<TextView
+		android:id="@+id/fld_peg_motorista" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text=""
+		android:layout_x="715px" 
+		android:layout_y="480px">
+	</TextView>
+	
+	<!-- FORMULARIO MOTORISTA SUBSTITUTO -->
+	<TextView
+		android:id="@+id/lbl_action_motorista_sub" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/acao_edit_scale"
+		android:layout_x="10px" 
+		android:layout_y="540px">
+	</TextView>
+	
+	<Spinner
+		android:id="@+id/fld_action_motorista_sub"
+		android:layout_width="215px" 
+		android:layout_height="60px"
+		android:entries="@array/substitute" 
+		android:entryValues="@array/values"
+		android:layout_x="10px"
+		android:layout_y="575px">
+	</Spinner>
+	
+	<TextView
+		android:id="@+id/lbl_cod_motorista_sub"
+		android:layout_width="wrap_content" 
+		android:layout_height="wrap_content"
+		android:text="@string/substituto_edit_scale"
+		android:layout_x="230px" 
+		android:layout_y="540px">
+	</TextView>
+	
+	<EditText
+		android:id="@+id/fld_cod_motorista_sub"
+		android:layout_width="290px"
+		android:layout_height="55px"
+		android:textSize="19px" 
+		android:layout_x="230px"
+		android:layout_y="577px">
+	</EditText>
+		
+	<TextView
+		android:id="@+id/lbl_ocorrencia_motorista" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/ocorrencia_edit_scale"
+		android:layout_x="530px" 
+		android:layout_y="540px">
+	</TextView>
+		
+	<Spinner
+		android:id="@+id/fld_ocorrencia_motorista"
+		android:layout_width="260px" 
+		android:layout_height="60px" 
+		android:layout_x="530px"
+		android:layout_y="575px">
+	</Spinner>
+	
+	<!-- COBRADOR Escalado -->
+	<TextView
+		android:id="@+id/div_cobrador" 
+		android:layout_width="780px"
+		android:layout_height="fill_parent"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:text="@string/cobrador_edit_scale"
+		android:layout_x="10px"
+		android:layout_y="645px"
+		android:paddingLeft="5px"
+    android:background="@color/title_bg">
+	</TextView>
+	
+	<TextView
+		android:id="@+id/lbl_action_cobrador" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/acao_edit_scale"
+		android:layout_x="10px" 
+		android:layout_y="690px">
+	</TextView>
+	
+	<Spinner
+		android:id="@+id/fld_action_cobrador"
+		android:layout_width="215px" 
+		android:layout_height="60px"
+		android:entries="@array/scaled" 
+		android:entryValues="@array/values"
+		android:layout_x="10px"
+		android:layout_y="725px">
+	</Spinner>
+	
+	<TextView
+		android:id="@+id/lbl_code_cobrador"
+		android:layout_width="wrap_content" 
+		android:layout_height="wrap_content"
+		android:text="@string/escalado_edit_scale"
+		android:layout_x="230px" 
+		android:layout_y="690px">
+	</TextView>
+	
+	<EditText
+		android:id="@+id/fld_cod_cobrador"
+		android:layout_width="290px"
+		android:layout_height="55px"
+		android:textSize="19px" 
+		android:layout_x="230px"
+		android:layout_y="727px">
+	</EditText>
+	
+	<TextView
+		android:id="@+id/lbl_tbl_cobrador" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/tabela_edit_scale"
+		android:layout_x="530px" 
+		android:layout_y="690px">
+	</TextView>
+		
+	<TextView
+		android:id="@+id/fld_tbl_cobrador" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text=""
+		android:layout_x="530px" 
+		android:layout_y="725px">
+	</TextView>
+	
+	<TextView
+		android:id="@+id/lbl_lin_cobrador" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/linha_edit_scale"
+		android:layout_x="630px" 
+		android:layout_y="690px">
+	</TextView>
+		
+	<TextView
+		android:id="@+id/fld_lin_cobrador" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text=""
+		android:layout_x="630px" 
+		android:layout_y="725px">
+	</TextView>
+	
+	<TextView
+		android:id="@+id/lbl_peg_cobrador" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/pegada_edit_scale"
+		android:layout_x="715px" 
+		android:layout_y="690px">
+	</TextView>
+		
+	<TextView
+		android:id="@+id/fld_peg_cobrador" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text=""
+		android:layout_x="715px" 
+		android:layout_y="725px">
+	</TextView>
+
+	<!-- FORMULARIO COBRADOR SUBSTITUTO -->
+	<TextView
+		android:id="@+id/lbl_action_cobrador_sub" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/acao_edit_scale"
+		android:layout_x="10px" 
+		android:layout_y="790px">
+	</TextView>
+	
+	<Spinner
+		android:id="@+id/fld_action_cobrador_sub"
+		android:layout_width="215px" 
+		android:layout_height="60px"
+		android:entries="@array/substitute" 
+		android:entryValues="@array/values"
+		android:layout_x="10px"
+		android:layout_y="825px">
+	</Spinner>
+	
+	<TextView
+		android:id="@+id/lbl_cod_cobrador_sub"
+		android:layout_width="wrap_content" 
+		android:layout_height="wrap_content"
+		android:text="@string/substituto_edit_scale"
+		android:layout_x="230px" 
+		android:layout_y="790px">
+	</TextView>
+	
+	<EditText
+		android:id="@+id/fld_cod_cobrador_sub"
+		android:layout_width="290px"
+		android:layout_height="55px"
+		android:textSize="19px" 
+		android:layout_x="230px"
+		android:layout_y="827px">
+	</EditText>
+	
+	<TextView
+		android:id="@+id/lbl_ocorrencia_cobrador" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/ocorrencia_edit_scale"
+		android:layout_x="530px" 
+		android:layout_y="790px">
+	</TextView>
+		
+	<Spinner
+		android:id="@+id/fld_ocorrencia_cobrador"
+		android:layout_width="260px" 
+		android:layout_height="60px" 
+		android:layout_x="530px"
+		android:layout_y="823px">
+	</Spinner>
+	
+	<!-- OUTROS -->
+	<TextView
+		android:id="@+id/div_outros"
+		android:layout_width="780px"
+		android:layout_height="wrap_content"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:text="@string/outros_edit_scale" 
+		android:layout_x="10px"
+		android:layout_y="890px"
+		android:paddingLeft="5px"
+   	android:background="@color/title_bg">
+	</TextView>
+	
+	<TextView
+		android:id="@+id/lbl_viagem_perdidas"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/viagens_edit_scale"
+		android:layout_x="10px" 
+		android:layout_y="935px">
+	</TextView>
+	
+	<EditText
+		android:id="@+id/fld_viagem_perdidas"
+		android:layout_width="210px"
+		android:layout_height="55px"
+		android:layout_x="10px" 
+		android:layout_y="975px">
+	</EditText>
+	
+	<TextView
+    android:id="@+id/lbl_local" 
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="@string/local_edit_scale"
+    android:layout_x="227px" 
+    android:layout_y="935px">
+	</TextView>
+    
+	<Spinner
+		android:id="@+id/fld_local"
+		android:layout_width="300px" 
+		android:layout_height="60px" 
+		android:layout_x="227px"
+		android:layout_y="973px">
+	</Spinner>
+  
+	<TextView
+		android:id="@+id/lbl_motivo_veiculo" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:text="@string/motivo_edit_scale"
+		android:layout_x="530px" 
+		android:layout_y="935px">
+	</TextView>
+		
+	<Spinner
+		android:id="@+id/fld_motivo_veiculo"
+		android:layout_width="260px" 
+		android:layout_height="60px" 
+		android:layout_x="530px"
+		android:layout_y="973px">
+	</Spinner>
+  
+  
+  <TextView 
+		android:id="@+id/lbl_observacoes"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="@string/obs_edit_scale"
+		android:layout_x="10px" 
+		android:layout_y="1035px">
+  </TextView>
+  
+  <EditText
+		android:id="@+id/fld_observacoes" 
+		android:layout_width="778px"
+		android:layout_height="55px"
+		android:textSize="19px"
+		android:layout_x="10px" 
+		android:layout_y="1075px">
+  </EditText>
+
+  <Button
+		android:id="@+id/btn_save"
+		android:layout_width="wrap_content" 
+		android:layout_height="55px"
+		android:text="@string/save_btn" 
+		android:layout_x="10px"
+		android:layout_y="1150px">
+  </Button>
+  
+  <Button
+		android:id="@+id/btn_cancel"
+		android:layout_width="wrap_content" 
+		android:layout_height="55px"
+		android:text="@string/cancel_btn"
+		android:layout_x="105px"
+		android:layout_y="1150px">
+  </Button>
+</AbsoluteLayout>
+</ScrollView>

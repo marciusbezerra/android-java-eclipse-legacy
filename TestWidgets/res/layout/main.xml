@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:orientation="vertical" >
+
+    <ScrollView
+        android:id="@+id/app_scroll"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content" >
+
+        <LinearLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" >
+
+            <Button
+                android:id="@+id/btSomaNumeros"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_soma_numeros" >
+            </Button>
+
+            <Button
+                android:id="@+id/sc_bt_menu"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_sistema_compras" >
+            </Button>
+
+            <Button
+                android:id="@+id/cs_bt_menu"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_calculo_salario" >
+            </Button>
+
+            <Button
+                android:id="@+id/lt_bt_menu"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_lista_telefonica" >
+            </Button>
+
+            <Button
+                android:id="@+id/vi_bt_menu"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_visualizador_imagens" >
+            </Button>
+
+            <Button
+                android:id="@+id/vi_bt_galeria"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_galeria_imagens" >
+            </Button>
+
+            <Button
+                android:id="@+id/menu_bt_testprogress"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_test_progresso" >
+            </Button>
+
+            <Button
+                android:id="@+id/menu_bt_testdatepicker"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_test_datepicker" >
+            </Button>
+
+            <Button
+                android:id="@+id/menu_bt_testtimepicker"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_test_timepicker" >
+            </Button>
+
+            <Button
+                android:id="@+id/menu_bt_cadastro"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_cadastro" >
+            </Button>
+
+            <Button
+                android:id="@+id/menu_bt_test_menu"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_test_menu" >
+            </Button>
+
+            <Button
+                android:id="@+id/menu_bt_lista_com_imagens"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_lista_com_imagens" >
+            </Button>
+
+            <Button
+                android:id="@+id/menu_bt_atualiza_interface"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/app_atualiza_interface" >
+            </Button>
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

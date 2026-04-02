@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout 
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/layout_root"
+	android:orientation="vertical"
+	android:layout_width="wrap_content"
+	android:layout_height="fill_parent">
+    
+  <TextView 
+		android:id="@+id/title_exit_scale"
+		android:layout_width="fill_parent"
+		android:layout_height="65px"
+		android:text="@string/title_search"
+		android:textAppearance="?android:attr/textAppearanceMedium"
+		android:layout_x="10px"
+		android:layout_y="10px"
+		android:paddingLeft="20px"
+		android:gravity="center_vertical"
+		android:background="#ff333333">
+	</TextView>
+	
+	<LinearLayout 
+		android:layout_width="fill_parent"
+		android:layout_height="1dp"
+		android:orientation="horizontal"
+		android:background="@drawable/border_top">
+	</LinearLayout>
+    
+  <LinearLayout 
+		xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layout_root"
+    android:orientation="horizontal"
+    android:layout_width="wrap_content"
+    android:layout_height="fill_parent"
+    android:layout_marginTop="20px">
+
+	<TextView 
+    android:id="@+id/horario_inicio"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="@string/search_label"
+    android:textColor="@color/title"
+    android:layout_marginLeft="15px"
+    android:layout_marginRight="10px"/>
+	    
+	<EditText
+    android:id="@+id/search"
+		android:layout_width="350px"
+		android:layout_height="wrap_content"
+		android:layout_marginRight="15px"/>
+	
+	<TextView 
+  	android:id="@+id/horario_inicio"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="@string/where_label"
+    android:textColor="@color/title"
+    android:layout_marginRight="10px"/>
+	
+	<Spinner 
+		android:id="@+id/filteringType"
+		android:layout_width="wrap_content"
+	  android:layout_height="wrap_content"
+	  android:entries="@array/filteringType"
+		android:entryValues="@array/filteringType"
+		android:layout_marginRight="10px"/>
+  </LinearLayout>
+				
+	<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layout_root"
+    android:orientation="horizontal"
+    android:layout_width="wrap_content"
+    android:layout_height="fill_parent"
+    android:layout_gravity="center_vertical|center_horizontal">
+				
+	<Button
+    android:id="@+id/searchBt"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="@string/search"
+		android:layout_marginTop="20px"
+		android:layout_marginBottom="20px"/>
+		
+	<Button
+    android:id="@+id/cancelBt"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="@string/cancel_btn"
+		android:layout_marginTop="20px"
+		android:layout_marginBottom="20px"/>
+  </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<resources>
+
+    <string name="app_name">MCB Pratice (Fragments)</string>
+    <string name="title_exemplo_detail">MCB Pratice (Fragments)</string>
+    <string name="title_exemplo_list">MCB Pratice (Fragments)</string>
+    <string name="msg_wellcome">Aqui serão apresentados vários exemplos praticados por mim retirados de tutorias lidos.</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout 
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/tabsLayout" 
+	android:layout_width="fill_parent"
+	android:layout_height="fill_parent" 
+	android:orientation="vertical"
+	android:background="@drawable/tab_bg_selector">
+	
+	<LinearLayout 
+		xmlns:android="http://schemas.android.com/apk/res/android"
+		android:layout_width="fill_parent"
+		android:layout_height="fill_parent"
+		android:orientation="horizontal">
+		
+	<ImageView
+		android:id="@+id/split"
+		android:layout_width="2px"
+		android:layout_height="fill_parent"
+    android:background="@drawable/split" />
+		
+	<TextView 
+		android:id="@+id/tabsText" 
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content" 
+		android:textSize="13dip"
+		android:textColor="@drawable/tab_text_selector"
+		android:paddingTop="14px"
+		android:paddingLeft="6px"/>
+	</LinearLayout>
+</LinearLayout>

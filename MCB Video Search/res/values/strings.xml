@@ -1,0 +1,13 @@
+<resources>
+
+    <string name="app_name">MCB Video Search</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="menu_settings">Settings</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="item_list_url_video">URL do vídeo</string>
+    <string name="item_list_go">GO</string>
+    <string name="search_label">Busca</string>
+    <string name="search_hint">Busque seu vídeo</string>
+    <string name="search_prompt">Fale sua busca</string>
+
+</resources>

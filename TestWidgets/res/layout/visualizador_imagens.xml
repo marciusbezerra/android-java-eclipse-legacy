@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:orientation="vertical" >
+
+    <LinearLayout
+        android:id="@+id/linearLayoutImage"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:orientation="vertical"
+        android:layout_weight="1" >
+
+        <ImageView
+            android:id="@+id/vi_imagem"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_weight="1"
+            android:isScrollContainer="false"
+            android:src="@drawable/img1" >
+        </ImageView>
+
+        <TextView
+            android:id="@+id/vi_info"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:gravity="center"
+            android:text="Foto 1" >
+        </TextView>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/linearLayoutButtons"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_horizontal" >
+
+        <Button
+            android:id="@+id/vt_bt_img1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Exibir Foto 1" >
+        </Button>
+
+        <Button
+            android:id="@+id/vt_bt_img2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Exibir Foto 2" >
+        </Button>
+    </LinearLayout>
+
+</LinearLayout>

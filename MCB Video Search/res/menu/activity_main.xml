@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_settings"
+        android:title="@string/menu_settings"
+        android:orderInCategory="100"
+        android:showAsAction="never" />
+    <item android:id="@+id/menu_send_face"
+        android:title="Facebook"
+        android:icon="@drawable/icon_video"
+        android:orderInCategory="0"
+        android:showAsAction="ifRoom|withText"/>
+    <item android:id="@+id/menu_send_email"
+        android:title="Email"
+        android:icon="@drawable/icon_video"
+        android:orderInCategory="1"
+        android:showAsAction="ifRoom|withText"/>
+    <item android:id="@+id/menu_seach"
+        android:title="Buscar"
+        android:icon="@drawable/icon_video"
+        android:orderInCategory="2"
+        android:showAsAction="always"
+        android:actionViewClass="android.widget.SearchView" />
+</menu>

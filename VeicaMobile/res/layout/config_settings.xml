@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+	
+	<CheckBoxPreference 
+		android:key="validate_change"
+		android:title="@string/validate_change"
+		android:defaultValue="true" />
+		
+	<ListPreference
+		android:title="@string/MotivoPadrao"
+		android:key="defaultMotiv"/>
+	
+	<ListPreference
+		android:title="@string/LocalPadrao"
+		android:key="defaultLocal"/>
+   		
+	<EditTextPreference
+		android:name="@string/Garagem"
+		android:defaultValue="0001"
+		android:title="@string/Garagem"
+		android:key="garage" />
+                
+	<ListPreference
+		android:title="@string/OcorrenciaPadrao"
+		android:key="defaultOccur" />
+      	
+	<ListPreference
+		android:title="@string/AcaoEscalado"
+		android:key="ActionScalepattern"
+		android:entries="@array/scaled"
+		android:entryValues="@array/values" />
+      		
+	<ListPreference
+		android:title="@string/Acaosubstituido"
+		android:key="actionchangepattern"
+		android:entries="@array/substitute"
+		android:entryValues="@array/values" />
+		
+	<ListPreference
+		android:title="@string/page_items"
+		android:entries="@array/items_per_page"
+		android:entryValues="@array/items_per_page" 
+		android:key="pagesize"
+		android:defaultValue="30"/>
+</PreferenceScreen>

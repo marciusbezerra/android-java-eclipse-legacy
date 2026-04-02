@@ -1,0 +1,3 @@
+<resources>
+    <item type="layout" name="activity_exemplo_list">@layout/activity_exemplo_twopane</item>
+</resources>

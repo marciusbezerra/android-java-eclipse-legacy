@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<resources>
+	<!-- General Application -->
+	<string name="app_name">Veica Mobile</string>
+	<string name="version">Ver.: %1$s</string>
+
+	<!-- Main Configuration -->
+	<string name="label_ws_address">Endereço do WebService do Tráfego Urbano</string>
+	<string name="value_ws_address">http://192.168.1.15:9090/TruService.asmx</string>
+	<string name="label_proxy">Proxy</string>
+	<string name="label_proxy_address">Endereço proxy</string>
+	<string name="label_proxy_port">Porta</string>
+	<string name="label_proxy_custom"/>
+	<string name="label_proxy_custom_port"/>
+	<string name="prefs_use_custom_proxy_error">Dados inválidos para utilização de proxy. Tente novamente.</string>
+  <string name="prefs_custom_proxy_invalid">Proxy inválido</string>
+	
+	<!-- Buttons -->
+	<string name="save_btn">Salvar</string>
+	<string name="cancel_btn">Cancelar</string>
+	<string name="confirm_btn">Confirmar</string>
+	<string name="back_btn">Voltar</string>
+	
+	<!-- Messages -->
+  <string name="msg_timeout">Tempo de conexão esgotado. Tente novamente.</string>
+  <string name="msg_waiting">Aguarde</string>
+  <string name="msg_load_data">Carregando dados...</string>
+  <string name="msg_check_data">Verifique os dados de usuário, senha e endereço do web service.</string>
+  <string name="msg_login">Realizando login...</string>
+  <string name="msg_wrong_data_login">Usuário ou Senha inválidos.</string>
+  <string name="msg_ok_exit_Scale">Modificação de pegada realizada com sucesso.</string>
+  <string name="msg_error_exit_Scale">Erro na Modificação de pegada: </string>
+  <string name="msg_incomplete_exit_Scale">Modificação de pegada não realizada: </string>
+  <string name="msg_load_data_driver">Carregando dados do Motorista...</string>
+  <string name="msg_load_data_collector">Carregando dados do Cobrador...</string>
+  <string name="msg_load_data_vehicle">Carregando dados do veículo...</string>
+  <string name="msg_logout">Saída realizada com sucesso.</string>
+  <string name="msg_no_result_for_date">Sem escala para data selecionada.</string>
+  <string name="msg_confirm_exit_scale">Saída confirmada com sucesso.</string>
+  <string name="msg_searching">Realizando a busca...</string>
+	
+	<!-- Search -->
+  <string name="title_search">Busca</string>
+	<string name="search_label">Procurar por</string>
+	<string name="where_label">em</string>
+	<string name="search">Buscar</string>
+	<string name="search_driver">Busca por Motorista</string>
+	<string name="search_collector">Busca por Cobrador</string>
+	<string name="search_vehicle">Busca por Veículo</string>
+	
+	<!-- Paginate -->
+	<string name="first_page">«</string>
+  <string name="previous_page">Anterior</string>
+  <string name="next_page">Próxima</string>
+  <string name="last_page">»</string>
+  <string name="label_show">Mostrando </string>
+  <string name="label_items"> itens de </string>
+  <string name="no_results_page">Sem itens para a data atual.</string>
+	
+	<!-- Exit Scale Dialog -->
+	<string name="title_exit_scale">Realizar Saída</string>
+	<string name="modify_scale">Modificar Pegada</string>
+	<string name="choose_option">Selecione a opção desejada</string>
+	
+	<!-- Code Garage -->
+	<string-array name="garage">
+		<item>0001</item>
+	</string-array>
+	
+	<!-- Action to Scaled and Substitute -->
+	<string-array name="scaled">
+		<item>Manter</item>
+		<item>Ajustar</item>
+		<item>Substituir</item>
+	</string-array>
+
+	<string-array name="substitute">
+		<item>Manter</item>
+		<item>Ajustar</item>
+		<item>Excluir</item>
+	</string-array>
+	
+	<string-array name="values">
+		<item>1</item>
+		<item>2</item>
+		<item>3</item>
+	</string-array>
+	
+	<!-- Items per page -->
+	<string-array name="items_per_page">
+		<item>10</item>
+		<item>15</item>
+		<item>20</item>
+		<item>25</item>
+		<item>30</item>
+		<item>35</item>
+		<item>40</item>
+		<item>45</item>
+		<item>50</item>
+	</string-array>
+	
+	<!-- Main Search -->
+	<string-array name="filteringType">
+	  <item>Veiculo</item>
+	  <item>Matricula</item>
+	  <item>Nome</item>
+	  <item>Todos</item>
+  </string-array>
+	
+	<!-- Configuration -->
+	<string name="MotivoPadrao">Motivo Padrão</string>
+	<string name="LocalPadrao">Local Padrão</string>
+	<string name="Garagem">Garagem</string>
+	<string name="OcorrenciaPadrao">Ocorrência Padrão</string>
+	<string name="AcaoEscalado">Ação escalado padrão</string>
+	<string name="Acaosubstituido">Ação substituido padrão</string>
+	<string name="always_connected">Dispositivo sempre Conectado</string>
+	<string name="validate_change">Validar substituição</string>
+	<string name="page_items">Itens por Página</string>
+
+	<!-- Login -->
+	<string name="usuario">Usuário</string>
+	<string name="senha">Senha</string>
+	<string name="entrar">Entrar</string>
+
+	<!-- Tabs -->
+	<string name="tab1">Saídas Registradas</string>
+	<string name="tab2">Saídas Modificadas</string>
+
+	<!-- Values to Scales -->
+	<string name="garagem">0001</string>
+	<string name="saiumodified">true</string>
+	<string name="saiutoday">false</string>
+	<string name="data">2007-07-16</string>
+	
+	<!-- About the Application -->
+	<string name="textabout">Veica Mobile Solution.</string>
+	
+  <!-- Menu -->
+  <string name="refresh_menu">Recarregar Escala</string>
+  <string name="settings_menu">Configuração</string>
+  <string name="exit_menu">Sair</string>
+  <string name="about_menu">Sobre</string>
+	
+	<!-- Column Name List Scales -->
+	<string name="col_horario_inicio">INÍCIO</string>
+	<string name="col_veiculo">VEÍCULO</string>
+	<string name="col_motorista">MOTORISTA</string>
+	<string name="col_cobrador">COBRADOR</string>
+	<string name="col_tabela">TABELA</string>
+	<string name="col_linha">LINHA</string>
+	<string name="col_pegada">PEG</string>
+	<string name="col_turno">TUR</string>
+	<string name="col_horario_final">FINAL</string>
+	<string name="col_escala">ESCALA</string>
+	
+	 <!-- Field Name to edit scale -->
+  <string name="horario_title_edit_scale">Horário</string>
+  <string name="horario_inicio_edit_scale">Início</string>
+  <string name="horario_final_edit_scale">Final</string>
+  <string name="veiculo_title_edit_scale">Veículo</string>
+  <string name="acao_edit_scale">Ação</string>
+  <string name="escalado_edit_scale">Escalado</string>
+  <string name="substituto_edit_scale">Substituto</string>
+  <string name="tabela_edit_scale">Tabela</string>
+  <string name="linha_edit_scale">Linha</string>
+  <string name="pegada_edit_scale">Pegada</string>
+  <string name="procurar_edit_scale">Procurar</string>
+  <string name="motorista_edit_scale">Motorista</string>
+  <string name="ocorrencia_edit_scale">Ocorrência</string>
+  <string name="cobrador_edit_scale">Cobrador</string>
+  <string name="outros_edit_scale">Outros</string>
+  <string name="viagens_edit_scale">Viagens Perdidas</string>
+  <string name="local_edit_scale">Local</string>
+  <string name="motivo_edit_scale">Motivo</string>
+  <string name="obs_edit_scale">Observações</string>
+</resources>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="br.com.TestesWidgets"
+    android:versionCode="1"
+    android:versionName="1.1" >
+
+    <uses-sdk
+        android:minSdkVersion="8"
+        android:targetSdkVersion="15" />
+
+    <application
+        android:icon="@drawable/cadastro"
+        android:label="@string/app_name" >
+        <activity
+            android:name=".TestesMenuActivity"
+            android:label="@string/app_name" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".SomaNumeros"
+            android:label="@string/app_soma_numeros" >
+        </activity>
+        <activity
+            android:name=".SistemaDeCompras"
+            android:label="@string/app_sistema_compras" >
+        </activity>
+        <activity
+            android:name=".CalculoDeSalario"
+            android:label="@string/app_calculo_salario" >
+        </activity>
+        <activity
+            android:name=".ListaTelefonica"
+            android:label="@string/app_lista_telefonica" >
+        </activity>
+        <activity
+            android:name=".VisualizadorImagens"
+            android:label="@string/app_visualizador_imagens" >
+        </activity>
+        <activity
+            android:name=".Galeria"
+            android:label="@string/app_galeria_imagens" >
+        </activity>
+        <activity
+            android:name=".TestProgress"
+            android:label="@string/app_test_progresso" >
+        </activity>
+        <activity
+            android:name=".TestDatePicker"
+            android:label="@string/app_test_datepicker" >
+        </activity>
+        <activity
+            android:name=".TestTimePicker"
+            android:label="@string/app_test_timepicker" >
+        </activity>
+        <activity
+            android:name=".Cadastro"
+            android:label="@string/app_cadastro" >
+        </activity>
+        <activity
+            android:name=".TestMenu"
+            android:label="@string/app_test_menu" >
+        </activity>
+        <activity
+            android:name=".ListaComImagens"
+            android:label="@string/app_lista_com_imagens" >
+        </activity>
+        <activity
+            android:name=".AtualizaInterfaceHandler"
+            android:label="@string/app_atualiza_interface" >
+        </activity>
+        <activity android:name="com.mcbsistemas.util.FileDialog" >
+        </activity>
+    </application>
+
+</manifest>
